@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hierro">#141519</color>
+    <color name="crema">#F2EBDD</color>
+    <color name="naranja">#F47521</color>
+    <color name="texto_suave">#A0A0A0</color>
+    <color name="blanco">#FFFFFF</color>
+
+    <color name="fondo">#000000</color>
+    <color name="fondo_elevado">#141519</color>
+    <color name="superficie">#23252B</color>
+    <color name="superficie2">#2B2E35</color>
+    <color name="superficie_translucida">#CC23252B</color>
+    <color name="acento">#F47521</color>
+    <color name="acento_suave">#33F47521</color>
+    <color name="texto">#FFFFFF</color>
+    <color name="texto_secundario">#B0B3B8</color>
+    <color name="peligro">#FF5252</color>
+    <color name="exito">#4CAF50</color>
+    <color name="borde">#3A3D45</color>
+    <color name="overlay">#99000000</color>
+    <color name="overlay_fuerte">#CC000000</color>
+</resources>

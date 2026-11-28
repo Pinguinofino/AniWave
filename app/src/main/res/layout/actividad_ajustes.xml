@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo">
+
+    <ImageView
+        android:id="@+id/imgFondoAjustes"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@null"
+        android:scaleType="centerCrop"
+        android:src="@drawable/fondo_pantalla" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#AA000000" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#CC141519"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="16dp">
+
+            <ImageButton
+                android:id="@+id/btnVolverAjustes"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="@android:string/cancel"
+                android:src="@android:drawable/ic_media_previous"
+                android:tint="@color/texto" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:text="@string/ajustes"
+                android:textColor="@color/texto"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/interfaz" android:textColor="@color/texto" android:textSize="18sp" android:textStyle="bold" />
+
+                <RadioGroup
+                    android:id="@+id/grupoTemas"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/fondo_tarjeta"
+                    android:padding="12dp">
+
+                    <RadioButton android:id="@+id/radioCrunchy" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/tema_crunchy" android:textColor="@color/texto" />
+                    <RadioButton android:id="@+id/radioOscuro" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/tema_oscuro" android:textColor="@color/texto" />
+                    <RadioButton android:id="@+id/radioClaro" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/tema_claro" android:textColor="@color/texto" />
+                    <RadioButton android:id="@+id/radioSakura" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/tema_sakura" android:textColor="@color/texto" />
+                    <RadioButton android:id="@+id/radioNeon" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/tema_neon" android:textColor="@color/texto" />
+                    <RadioButton android:id="@+id/radioPersonalizado" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/tema_personalizado" android:textColor="@color/texto" />
+                </RadioGroup>
+
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="@string/color_acento" android:textColor="@color/texto_secundario" />
+                <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:scrollbars="none">
+                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <Button android:id="@+id/acentoNaranja" android:layout_width="44dp" android:layout_height="44dp" android:background="@drawable/fondo_boton" android:text="" />
+                        <Button android:id="@+id/acentoRosa" android:layout_width="44dp" android:layout_height="44dp" android:layout_marginStart="8dp" android:background="@drawable/fondo_boton" android:text="" />
+                        <Button android:id="@+id/acentoAzul" android:layout_width="44dp" android:layout_height="44dp" android:layout_marginStart="8dp" android:background="@drawable/fondo_boton" android:text="" />
+                        <Button android:id="@+id/acentoVerde" android:layout_width="44dp" android:layout_height="44dp" android:layout_marginStart="8dp" android:background="@drawable/fondo_boton" android:text="" />
+                        <Button android:id="@+id/acentoMorado" android:layout_width="44dp" android:layout_height="44dp" android:layout_marginStart="8dp" android:background="@drawable/fondo_boton" android:text="" />
+                    </LinearLayout>
+                </HorizontalScrollView>
+
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="@string/layout_inicio" android:textColor="@color/texto_secundario" />
+                <RadioGroup android:id="@+id/grupoLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:background="@drawable/fondo_tarjeta" android:padding="12dp">
+                    <RadioButton android:id="@+id/layoutGrid" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/layout_grid" android:textColor="@color/texto" />
+                    <RadioButton android:id="@+id/layoutLista" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/layout_lista" android:textColor="@color/texto" />
+                </RadioGroup>
+
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="@string/fondo_personalizado" android:textColor="@color/texto_secundario" />
+                <EditText android:id="@+id/inputFondoPersonalizado" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="8dp" android:background="@drawable/fondo_input" android:hint="https://..." android:inputType="textUri" android:paddingStart="12dp" android:paddingEnd="12dp" android:textColor="@color/texto" android:textColorHint="@color/texto_secundario" />
+
+                <Button android:id="@+id/btnAplicarInterfaz" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="12dp" android:background="@drawable/fondo_boton" android:text="@string/aplicar" android:textAllCaps="false" android:textColor="@color/blanco" />
+
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="@string/datos" android:textColor="@color/texto" android:textSize="18sp" android:textStyle="bold" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:background="@drawable/fondo_tarjeta" android:orientation="vertical" android:padding="12dp">
+                    <Button android:id="@+id/btnLimpiarHistorial" android:layout_width="match_parent" android:layout_height="42dp" android:background="@drawable/fondo_boton_secundario" android:text="@string/limpiar_historial" android:textAllCaps="false" android:textColor="@color/texto" />
+                    <Button android:id="@+id/btnLimpiarDescargas" android:layout_width="match_parent" android:layout_height="42dp" android:layout_marginTop="8dp" android:background="@drawable/fondo_boton_secundario" android:text="@string/limpiar_descargas" android:textAllCaps="false" android:textColor="@color/texto" />
+                </LinearLayout>
+
+                <TextView android:id="@+id/txtInfoDescargas" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="@color/texto_secundario" android:textSize="13sp" />
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</FrameLayout>
